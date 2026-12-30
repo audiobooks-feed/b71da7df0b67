@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>A Short Stay in Hell</title>
+  <link>https://github.com/audiobooks-feed/b71da7df0b67</link>
+  <description>A Short Stay in Hell</description>
+  <language>en-gb</language>
+  <itunes:author>Steven L. Peck</itunes:author>
+  <itunes:image href="https://raw.githubusercontent.com/audiobooks-feed/b71da7df0b67/main/cover.png"/>
+  <itunes:block>Yes</itunes:block>
+  <item>
+    <title>A Short Stay in Hell</title>
+    <guid isPermaLink="false">35f80835-d50d-4475-a90e-6a726f31c634</guid>
+    <pubDate>Wed, 30 Dec 2026 22:02:32 +0000</pubDate>
+    <enclosure url="https://github.com/audiobooks-feed/b71da7df0b67/releases/download/audio/audio.m4a" length="94278737" type="audio/mp4"/>
+  </item>
+</channel>
+</rss>
